@@ -1,4 +1,4 @@
-# Hi, I'm Ahmed Hesham 👋
+# Hi, I'm Ahmed Hesham 
 
 <p align="center">
   <img src="profile.jpg" alt="Ahmed Hesham" width="190" height="190" />
